@@ -14,3 +14,10 @@ Features
    * loss function.
    * activation function.
 4. Classification vs regression.
+5. Scalars:
+   * Loss and metrics change with epoch.
+   * Training speed.
+   * Change of weights and biases over time.
+6. Graphs:
+   * Plots of loss and accuracy vs epoch.
+   * Histograms and distributions of a tensor overtime. 
