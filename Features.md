@@ -20,4 +20,5 @@ Features
    * Change of weights and biases over time.
 6. Graphs:
    * Plots of loss and accuracy vs epoch.
-   * Histograms and distributions of a tensor overtime. 
+   * Histograms and distributions of tensor overtime. 
+7. TensorFlow and Sklearn compatibility.
